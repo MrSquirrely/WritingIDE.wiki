@@ -154,5 +154,5 @@ See [[Publishing a Plugin]].
 ## Rules of the road
 
 - A plugin runs inside WritingIDE with the writer's rights. Read and write only what you need, and never leave the project folder with paths that came from a project file.
-- Plugins must be under a license compatible with the GPL (the GPL itself, MIT, Apache 2.0 and similar), because they are loaded into WritingIDE.
+- Your plugin can use any license, open or closed. The SDK is MIT, and WritingIDE's [plugin exception](https://github.com/MrSquirrely/WritingIDE/blob/main/PLUGIN-EXCEPTION.md) lets a plugin that only uses the plugin interface stay outside the GPL. Code you copy out of WritingIDE itself stays GPL. To be in the plugin list, though, a plugin's source must be readable: see [[Publishing a Plugin]].
 - Exceptions in your commands and event handlers are caught and logged, but a slow handler makes typing slow.

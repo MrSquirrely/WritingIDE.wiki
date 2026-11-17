@@ -48,4 +48,4 @@ This publishes self-contained builds for x64 and ARM64 and packs them with [Velo
 
 ## License
 
-WritingIDE is under the GNU General Public License, version 3 or (at your option) any later version. Contributions are accepted under the same license.
+WritingIDE is under the GNU General Public License, version 3 or (at your option) any later version. The plugin SDK (`src/WritingIDE.Sdk`) is under the MIT License, and a [plugin exception](https://github.com/MrSquirrely/WritingIDE/blob/main/PLUGIN-EXCEPTION.md) lets plugins use any license. Contributions are accepted under the same terms.

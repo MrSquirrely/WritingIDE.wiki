@@ -2,6 +2,12 @@
 
 WritingIDE's plugin list is built from the [discussions](https://github.com/MrSquirrely/WritingIDE/discussions) on its GitHub repository. Each plugin is one discussion, so it gets a page where people can read about it and ask you questions.
 
+## Before you start: the source must be readable
+
+Only **open source** or **source-available** plugins are approved for the plugin list. A plugin runs with the writer's own rights, so a maintainer has to be able to read what it does before approving it. Put a link to the source in the `homepage` field.
+
+Your license is your choice. It does not have to be the GPL or any open-source license: WritingIDE's [plugin exception](https://github.com/MrSquirrely/WritingIDE/blob/main/PLUGIN-EXCEPTION.md) lets plugins use any terms. A plugin whose source is not public can still be shared: writers install it by hand (see [[Plugins]]), it just is not in the list.
+
 ## 1. Package it
 
 Zip the plugin's DLLs (and any dependencies it brings). Leave out `WritingIDE.Sdk.dll` and `WritingIDE.Core.dll`: WritingIDE supplies those. The DLLs go at the top level of the zip.
@@ -62,7 +68,7 @@ homepage: https://github.com/you/your-plugin
 | `sdk` | The SDK version it needs. WritingIDE with an older SDK shows the plugin but will not install it |
 | `download` | An https link to the zip. Required |
 | `sha256` | The zip's SHA-256, 64 hex characters. Required |
-| `homepage` | Your source or home page |
+| `homepage` | Where the plugin's source can be read. Needed for approval |
 
 ## 5. Wait for approval
 
@@ -88,4 +94,4 @@ So a writer only ever installs the exact file a maintainer approved.
 
 ## For maintainers
 
-To approve a listing: check the plugin's source and the zip, add the **plugin** label, and comment `approve` followed by the checksum from the block. To remove a listing, take the label off. To rebuild the index by hand, run the "Plugin index" workflow from the Actions tab.
+To approve a listing: check that the source is public and read it, check that the zip is built from it, add the **plugin** label, and comment `approve` followed by the checksum from the block. To remove a listing, take the label off. To rebuild the index by hand, run the "Plugin index" workflow from the Actions tab.
