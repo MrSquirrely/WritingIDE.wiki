@@ -1,0 +1,1 @@
+WritingIDE is free software under the [GPL, version 3 or later](https://github.com/MrSquirrely/WritingIDE/blob/main/LICENSE). [Source](https://github.com/MrSquirrely/WritingIDE) · [Discussions and plugins](https://github.com/MrSquirrely/WritingIDE/discussions)
