@@ -24,7 +24,19 @@ In PowerShell:
 
 ## 4. Start a discussion
 
-In the **Show and tell** category, describe the plugin for writers: what it does and how to use it. Include this block anywhere in the post:
+Start a discussion in the category that fits it best:
+
+| Category | For plugins that add |
+|---|---|
+| Rules and Style Checks | Grammar, style, genre and continuity rules |
+| Worldbuilding | Maps, calendars, invented languages, character portraits |
+| Planning and Structure | Outlining, beat sheets, plot and timeline tools |
+| Motivation and Progress | Goals, statistics, games, sprints |
+| Atmosphere and Focus | Sound, themes, focus modes |
+| Export and Publishing | Export formats, submission and publishing tools |
+| Integrations | Links to other apps and services |
+
+Describe the plugin for writers: what it does and how to use it. Include this block anywhere in the post:
 
 ````
 ```plugin
@@ -68,6 +80,11 @@ Upload the new zip, then edit the block: the new `version`, `download` and `sha2
 4. WritingIDE reads that file, and before installing checks the download against the checksum in it.
 
 So a writer only ever installs the exact file a maintainer approved.
+
+## Other places to talk
+
+- **Plugin Requests:** ideas for plugins that do not exist yet.
+- **Plugin Development:** questions about the SDK and building plugins.
 
 ## For maintainers
 
