@@ -41,7 +41,7 @@ A rule that only some writers want belongs in a plugin instead: see [[Creating a
 ## Installers
 
 ```powershell
-.\build\release.ps1 -Version 1.0.0 -UpdateUrl https://github.com/<owner>/<releases-repo>
+.\build\release.ps1 -Version 1.2.0 -UpdateUrl https://github.com/<owner>/<releases-repo>
 ```
 
 This publishes self-contained builds for x64 and ARM64 and packs them with [Velopack](https://velopack.io) into installers, portable zips and update packages in `artifacts\releases`. The README has the details, including signing.

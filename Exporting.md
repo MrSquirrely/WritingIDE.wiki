@@ -15,6 +15,8 @@
 
 Plugins can add more formats; they appear in the same list.
 
+To write the project as a folder Novel Forge can read (story bible, style guide, recap, outlines, chapters and audits), use **File > Export Novel Forge Folder**: see [[Novel Forge]].
+
 ## Options
 
 - **What to export:** the whole manuscript (or series), one book, or the current chapter.

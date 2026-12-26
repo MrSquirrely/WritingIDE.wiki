@@ -28,12 +28,16 @@ A story element is anything in your world with a name:
 | Place | Towns, buildings, countries |
 | Item | Objects that matter: a compass, a sword, a clue |
 | Faction | Groups: guilds, families, armies |
-| Event | Things that happen or happened: a storm, a war |
-| Lore | Magic systems, ranks, glossary terms |
+| History | Things that happened: a storm, a war. Added with **Add Event** |
+| World Rule | How the world works: a magic system and its cost, a law |
+| Culture | Customs, festivals, beliefs |
+| Term | Words of the world: ranks, slang, glossary entries |
+
+Projects from before version 1.2 may also have **Lore** entries. They still work; **Project > Reclassify Lore Entries** turns each into one of the kinds above (see [[Novel Forge]]).
 
 ### Create one
 
-- **Project > Add Character** (or Place, Item, Faction, Event), or the toolbar buttons.
+- **Project > Add Character** (or Place, Item, Faction, Event, World Rule, Culture, Term), or the toolbar buttons.
 - In the text: put the caret on a capitalised word, press **Ctrl+.** and choose **Create story element from this word**.
 - By importing: see [[Importing]].
 
@@ -42,10 +46,13 @@ A story element is anything in your world with a name:
 Open an element (double-click it in the tree, or press **F12** on its name in a chapter) to edit:
 
 - **Name** and **aliases**: other names the text uses for it ("Elena", "Marsh" for "Elena Marsh").
+- **ID**: a permanent ID such as `CHR-elena-marsh`, made from the name when you add the element. It does not change when you rename.
 - **Summary**: one line, shown when you hover the name in a chapter.
-- **Attributes**: key and value pairs such as `Age: 41`, `Eyes: grey`, `Role: Protagonist`. Several rules read them (see below).
+- **Fixed facts** (attributes): key and value pairs such as `Age: 41`, `Eyes: grey`, `Role: Protagonist`. Several rules read them (see below). **Add the standard fields** adds the usual ones for the kind.
+- **Current state**: what is true right now (location, condition, what they know), each with the chapter it is true as of. See [[Novel Forge]].
 - **Relationships**: links to other elements with a label, such as "sister of" or "rival of".
 - **Notes**: anything else.
+- **Links from this entry** and **Mentioned in**: the IDs its fields name, and where the bible, outlines and recap name it.
 - **Appearances**: the chapters that mention it.
 
 ### Attributes the rules understand

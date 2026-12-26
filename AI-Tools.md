@@ -23,6 +23,7 @@ Paste the key and choose a model.
 - **Beta Read Chapter** and **Check Continuity with AI:** the AI's notes go in the comment margin, attached to the passages they are about. Resolve or delete them as you go.
 - **Rewrite Selection:** select text, then right-click > **AI** (or AI > Rewrite Selection): Tighten, Make More Vivid, Simplify, Fix Grammar, or your own instruction. The suggestion opens beside the original; edit it, then Replace. Ctrl+Z undoes it.
 - **Send to AI** in the Import dialog: see [[Importing]].
+- **The Workflow steps** (Bible, Lore, Style, Outline, Draft, Sync, Audit, Revise) can each use the AI. They send only what the chapter needs, not the whole book, and you approve what comes back before it is saved: see [[Novel Forge Workflow]].
 
 ## Privacy
 

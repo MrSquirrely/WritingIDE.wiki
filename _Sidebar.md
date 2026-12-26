@@ -22,6 +22,10 @@
 - [[Saving, Recovery and Git]]
 - [[AI Tools]]
 
+**Novel Forge**
+- [[Novel Forge]]
+- [[Novel Forge Workflow]]
+
 **Plugins**
 - [[Plugins]]
 - [[Creating a Plugin]]

@@ -2,6 +2,8 @@
 
 **File > Import** (Ctrl+Shift+I, or the Import button on the toolbar and Start Page) brings in a story bible, a manuscript or notes, with an AI's help if you want it.
 
+
+A novel kept the Novel Forge way (a folder with `story-bible.md`, `chapters/`, `outlines/` and so on) has its own command, **File > Import Novel Forge Project**: see [[Novel Forge]].
 ## Import a manuscript directly
 
 A Markdown manuscript imports with no AI involved:
@@ -22,7 +24,7 @@ Pick what the AI should do:
 
 | Choice | For |
 |---|---|
-| Convert a story bible we made in the chat | A world bible written earlier in an AI conversation. Characters, places, factions, events and lore become story elements; the premise and plot plan go into the Story Bible; planned chapters become Outline chapters |
+| Convert a story bible we made in the chat | A world bible written earlier in an AI conversation. Characters, places, factions, history and lore become story elements; the premise and plot plan go into the Story Bible; planned chapters become Outline chapters |
 | Convert a manuscript the AI wrote in the chat | Every chapter word for word, plus the characters and places in it |
 | Convert my own draft or notes | Your own material |
 | Develop a story idea | Starting from a premise |

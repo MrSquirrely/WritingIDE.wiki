@@ -1,6 +1,6 @@
 # WritingIDE
 
-WritingIDE is an IDE for novelists, modelled on Visual Studio. You create a **project**, add **chapters** (like source files) and **story elements** (like classes: characters, places, items, factions, events and lore), and the editor gives you IntelliSense for your world and a grammar engine that reports problems the way a compiler does.
+WritingIDE is an IDE for novelists, modelled on Visual Studio. You create a **project**, add **chapters** (like source files) and **story elements** (like classes: characters, places, items, factions, history, world rules, cultures and terms), and the editor gives you IntelliSense for your world and a grammar engine that reports problems the way a compiler does.
 
 It runs on Windows 10 and 11. It is free software under the [GPL, version 3 or later](https://github.com/MrSquirrely/WritingIDE/blob/main/LICENSE).
 
@@ -28,6 +28,10 @@ It runs on Windows 10 and 11. It is free software under the [GPL, version 3 or l
 - [[Saving, Recovery and Git]]
 - [[AI Tools]]
 
+**Novel Forge**
+- [[Novel Forge]]: the bible, IDs, fixed facts and state, outlines, the recap, the style guide, import and export
+- [[Novel Forge Workflow]]: Bible, Lore, Style, Outline, Draft, Sync, Audit and Revise
+
 **Plugins**
 - [[Plugins]]: the plugin list, Harper, switching extensions off
 - [[Creating a Plugin]]
@@ -42,7 +46,7 @@ It runs on Windows 10 and 11. It is free software under the [GPL, version 3 or l
 
 | Visual Studio | WritingIDE |
 |---|---|
-| Solution Explorer | The project tree: Story Bible, Manuscript, Characters, Places, Items, Factions, Events, Lore |
+| Solution Explorer | The project tree: Story Bible, Manuscript, Characters, Places, Items, Factions, History, World Rules, Culture, Terms |
 | A solution with several projects | A series with several books that share one cast and world |
 | IntelliSense | Type `person.` or `place.` to list your characters or places |
 | Go To Definition (F12) | Opens the story element |
